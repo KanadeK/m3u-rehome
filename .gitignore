@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.coverage*
+htmlcov/
+.ruff_cache/
+.demo/
+*.rehome.json
+*.repaired.m3u
+*.repaired.m3u8
