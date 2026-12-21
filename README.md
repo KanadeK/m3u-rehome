@@ -80,4 +80,4 @@ python -m build
 python -m pip uninstall m3u-rehome
 ```
 
-Delete the plans/new playlists you no longer need. The tool writes no user cache or configuration and never modifies media. Tests use synthetic files and temporary directories. CI checks Python 3.11/3.14 on Windows, Linux and macOS. [MIT license](LICENSE), [third-party notes](THIRD_PARTY.md).
+Delete the plans/new playlists you no longer need. The tool writes no user cache or configuration and never modifies media. Tests use synthetic files and temporary directories. CI checks Python 3.11/3.14 on Windows, Linux and macOS. [MITNC-1.0](LICENSE), [third-party notes](THIRD_PARTY.md).
